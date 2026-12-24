@@ -1,9 +1,9 @@
 # Site settings
 title: Yesenia Rivera
 url: https://yrive.github.io/cybersecurity-portfolio
-description: "Portfolio of cybersecurity work samples for a junior-level cybersecurity professional."
-Keywords: "cybersecurity, cyber, security, portfolio, tech"
-skills: "Cybersecurity - Analyst - Ethical Hacker"
+description: "Yesenia Rivera: cybersecurity work samples, and the apps and tools of BrunchLore."
+Keywords: "cybersecurity, cyber, security, portfolio, tech, BrunchLore, app developer"
+skills: "Cybersecurity - Analyst - Ethical Hacker - Founder of BrunchLore"
 meta_author: Yesenia Rivera
 
 # Google webmaster tools
@@ -39,7 +39,12 @@ footer:
   
 # Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, etc.)
 social:
-    
+  - { title: globe, style: fa-solid, name: BrunchLore website, url: "https://brunchlore.com" }
+  - { title: app-store-ios, style: fa-brands, name: App Store, url: "https://apps.apple.com/us/app/brunchlore/id6847823691" }
+  - { title: instagram, style: fa-brands, name: Instagram, url: "https://www.instagram.com/thebrunchloredesk/" }
+  - { title: github, style: fa-brands, name: GitHub, url: "https://github.com/yrive" }
+  - { title: envelope, style: fa-solid, name: Email, url: "mailto:hello@brunchlore.com" }
+
 location: 
   - line: Salinas, California
 
