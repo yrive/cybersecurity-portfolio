@@ -7,5 +7,5 @@ alt: Developer
 
 project-url:
 
-description: Developing apps for Apple, browser extensions for Google Chrome, and plugins for Claude.
+description: Developing apps for Apple, browser extensions for Google Chrome, and plugins for Claude. Member of the GitHub Developer Program.
 ---
