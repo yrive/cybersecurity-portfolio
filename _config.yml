@@ -33,16 +33,12 @@ color:
 # Footer settings
 footer:
   copyright: Yesenia Rivera
-  location: California
   social: Around the Web
   credits: Credits
   
 # Social networks usernames (many more available: google-plus, flickr, dribbble, pinterest, instagram, tumblr, etc.)
 social:
     
-location: 
-  - line: Salinas, California
-
 # Credits content
 credits: 'Freelancer is a free to use, open source Bootstrap theme created by <a href="http://startbootstrap.com">Start Bootstrap</a>.
 Cyber icons created by <a href="https://www.flaticon.com/free-icons/cyber-attack" title="cyber attack icons">Freepik - Flaticon</a>.'
