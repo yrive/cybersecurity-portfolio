@@ -41,6 +41,15 @@ contact_info:
     - name: Hack The Box
       handle: yrive
       url:
+    - name: Discord
+      handle: yrive_
+      url:
+    - name: Instagram
+      handle: thebrunchloredesk
+      url: https://www.instagram.com/thebrunchloredesk/
+    - name: Website
+      handle: brunchlore.com
+      url: https://brunchlore.com
 
 # Color settings (hex-codes without the leading hash-tag)
 color:
