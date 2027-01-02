@@ -396,7 +396,7 @@ footer .footer-below {
 .social-row {
     display: flex;
     justify-content: center;
-    gap: 18px;
+    gap: 14px;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -406,26 +406,29 @@ footer .footer-below {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 76px;
-    height: 76px;
+    width: 50px;
+    height: 50px;
     padding: 0;
     border: 2px solid #fff;
     border-radius: 100%;
-    font-size: 36px;
+    color: #fff;
+    background: transparent;
+    font-size: 20px;
     line-height: 1;
     text-decoration: none;
 
     svg {
-        width: 44px;
-        height: 44px;
+        width: 25px;
+        height: 25px;
         fill: currentColor;
     }
 }
 
 .btn-social:hover,
 .btn-social:focus {
+    color: #{{ site.color.secondary }};
+    background: #fff;
     text-decoration: none;
-    box-shadow: 0 0 0 3px #fff;
 }
 
 .btn-social:focus-visible,
@@ -445,7 +448,7 @@ footer .footer-col .contact-line {
     font-size: 14px;
 }
 
-@media (max-width: 767px) {
+@media (max-width: 480px) {
     .social-row {
         gap: 5px;
     }
@@ -453,12 +456,6 @@ footer .footer-col .contact-line {
     .btn-social {
         width: 44px;
         height: 44px;
-        font-size: 23px;
-
-        svg {
-            width: 28px;
-            height: 28px;
-        }
     }
 }
 
@@ -470,7 +467,7 @@ footer .footer-col .contact-line {
     .btn-social {
         width: 38px;
         height: 38px;
-        font-size: 20px;
+        font-size: 18px;
     }
 }
 
@@ -575,11 +572,13 @@ footer .footer-col .contact-line {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 76px;
-    height: 76px;
+    width: 50px;
+    height: 50px;
     margin: 0 auto 10px;
+    border: 2px solid #{{ site.color.secondary-dark }};
     border-radius: 100%;
-    font-size: 36px;
+    color: #{{ site.color.secondary-dark }};
+    font-size: 20px;
 }
 
 .proof-tagline {
@@ -603,17 +602,14 @@ footer .footer-col .contact-line {
 
     .portfolio-modal .proof-row a {
         display: grid;
-        grid-template-columns: 56px 1fr;
+        grid-template-columns: 50px 1fr;
         column-gap: 14px;
         text-align: left;
     }
 
     .proof-icon {
         grid-row: 1 / span 2;
-        width: 56px;
-        height: 56px;
         margin: 0;
-        font-size: 26px;
     }
 }
 

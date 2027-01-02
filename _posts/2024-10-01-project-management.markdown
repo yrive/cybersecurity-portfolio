@@ -40,18 +40,12 @@ proof:
     tagline: What shipped, and what is next.
     url: https://brunchlore.com/whats-new/
     icon: fas fa-list-check
-    color: "#fdd36a"
-    ink: "#001846"
   - name: brunchlore.com
     tagline: One home for every app and website.
     url: https://brunchlore.com
     icon: fas fa-globe
-    color: "#2dd7b9"
-    ink: "#001846"
   - name: "@thebrunchloredesk"
     tagline: One Instagram voice for the whole brand.
     url: https://www.instagram.com/thebrunchloredesk/
     icon: fab fa-instagram
-    color: "linear-gradient(45deg, #F56040, #E1306C 35%, #C13584 65%, #833AB4)"
-    ink: "#fff"
 ---
