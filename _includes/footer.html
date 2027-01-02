@@ -3,19 +3,13 @@
   <div class="footer-above">
     <div class="container">
       <div class="row">
-        <div class="footer-col col-md-4">
-          <h3>Location</h3>
-          <p>{{ site.contact_info.location }}</p>
-        </div>
-        <div class="footer-col col-md-4">
+        <div class="footer-col col-md-12">
           <h3>{{ site.footer.social }}</h3>
-          <p>{% for link in site.contact_info.links %}{% if link.handle %}
-            {{ link.name }}: {% if link.url %}<a href="{{ link.url }}">{{ link.handle }}</a>{% else %}{{ link.handle }}{% endif %}<br>{% endif %}{% endfor %}
-          </p>
-        </div>
-        <div class="footer-col col-md-4">
-          <h3>Email</h3>
-          <p><a href="mailto:{{ site.contact_info.email }}">{{ site.contact_info.email }}</a></p>
+          <ul class="social-row">{% for link in site.contact_info.links %}{% if link.handle %}
+            <li>{% if link.url %}<a class="btn-social" href="{{ link.url }}" title="{{ link.name }}: {{ link.handle }}" aria-label="{{ link.name }}: {{ link.handle }}">{% else %}<button type="button" class="btn-social" data-handle="{{ link.name }}: {{ link.handle }}" title="{{ link.name }}: {{ link.handle }}" aria-label="Show {{ link.name }} handle">{% endif %}{% if link.svg %}{% include icons/{{ link.svg }} %}{% else %}<i class="{{ link.fa }}" aria-hidden="true"></i>{% endif %}{% if link.url %}</a>{% else %}</button>{% endif %}</li>{% endif %}{% endfor %}
+          </ul>
+          <p class="social-handle" id="social-handle" role="status"></p>
+          <p class="contact-line"><a href="mailto:{{ site.contact_info.email }}">{{ site.contact_info.email }}</a><br>{{ site.contact_info.location }}</p>
         </div>
       </div>
       <div class="row">
@@ -36,6 +30,14 @@
     </div>
   </div>
 </footer>
+<script>
+  // Icons without a profile link show their handle under the row when pressed.
+  document.querySelectorAll('.social-row button').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.getElementById('social-handle').textContent = b.getAttribute('data-handle');
+    });
+  });
+</script>
 
 <!-- Scroll to Top Button (Only visible on small and extra-small screen sizes) -->
 <div class="scroll-top page-scroll visible-xs visible-sm">

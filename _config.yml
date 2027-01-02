@@ -29,25 +29,32 @@ contact_info:
   email: yesenia.rivera3221@gmail.com
   links:
     - name: LinkedIn
+      fa: fab fa-linkedin-in
       handle: yrive
       url: https://www.linkedin.com/in/yrive/
     - name: GitHub
+      fa: fab fa-github
       handle: yrive
       url: https://github.com/yrive
-    # A site stays hidden until its handle is filled in. Without a url, the handle shows as plain text.
+    # A site stays hidden until its handle is filled in. Without a url, its icon is a button that shows the handle.
     - name: TryHackMe
+      svg: tryhackme.svg
       handle: yrive
       url: https://tryhackme.com/p/yrive
     - name: Hack The Box
+      svg: hackthebox.svg
       handle: yrive
       url:
     - name: Discord
+      fa: fab fa-discord
       handle: yrive_
       url:
     - name: Instagram
+      fa: fab fa-instagram
       handle: thebrunchloredesk
       url: https://www.instagram.com/thebrunchloredesk/
     - name: Website
+      fa: fas fa-globe
       handle: brunchlore.com
       url: https://brunchlore.com
 

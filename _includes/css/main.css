@@ -393,21 +393,96 @@ footer .footer-below {
     background-color: #{{ site.color.secondary-dark }};
 }
 
+.social-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
 .btn-social {
-    display: inline-block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 50px;
     height: 50px;
+    padding: 0;
     border: 2px solid #fff;
     border-radius: 100%;
-    text-align: center;
+    color: #fff;
+    background: transparent;
     font-size: 20px;
-    line-height: 45px;
+    line-height: 1;
+
+    svg {
+        width: 27px;
+        height: 27px;
+        fill: currentColor;
+    }
+}
+
+a.btn-social:hover,
+a.btn-social:focus,
+button.btn-social:hover,
+button.btn-social:focus {
+    color: #{{ site.color.secondary }};
+    background: #fff;
+    text-decoration: none;
+}
+
+a.btn-social:focus-visible,
+button.btn-social:focus-visible,
+footer .contact-line a:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+}
+
+footer .footer-col .social-handle {
+    min-height: 24px;
+    margin: 10px 0 0;
+    font-size: 15px;
+}
+
+footer .footer-col .contact-line {
+    margin: 4px 0 0;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .social-row {
+        gap: 6px;
+    }
+
+    .btn-social {
+        width: 40px;
+        height: 40px;
+        font-size: 17px;
+
+        svg {
+            width: 23px;
+            height: 23px;
+        }
+    }
 }
 
 .btn:focus,
 .btn:active,
 .btn.active {
     outline: 0;
+}
+
+@media (max-width: 359px) {
+    .social-row {
+        gap: 4px;
+    }
+
+    .btn-social {
+        width: 36px;
+        height: 36px;
+    }
 }
 
 .scroll-top {
