@@ -6,10 +6,10 @@
         <div class="footer-col col-md-12">
           <h3>{{ site.footer.social }}</h3>
           <ul class="social-row">{% for link in site.contact_info.links %}{% if link.handle %}
-            <li>{% if link.url %}<a class="btn-social" href="{{ link.url }}" title="{{ link.name }}: {{ link.handle }}" aria-label="{{ link.name }}: {{ link.handle }}">{% else %}<button type="button" class="btn-social" data-handle="{{ link.name }}: {{ link.handle }}" title="{{ link.name }}: {{ link.handle }}" aria-label="Show {{ link.name }} handle">{% endif %}{% if link.svg %}{% include icons/{{ link.svg }} %}{% else %}<i class="{{ link.fa }}" aria-hidden="true"></i>{% endif %}{% if link.url %}</a>{% else %}</button>{% endif %}</li>{% endif %}{% endfor %}
+            <li>{% if link.url %}<a class="btn-social" style="background: {{ link.color }}; color: {{ link.ink }}" href="{{ link.url }}" title="{{ link.name }}: {{ link.handle }}" aria-label="{{ link.name }}: {{ link.handle }}">{% else %}<button type="button" class="btn-social" style="background: {{ link.color }}; color: {{ link.ink }}" data-handle="{{ link.name }}: {{ link.handle }}" title="{{ link.name }}: {{ link.handle }}" aria-label="Show {{ link.name }} handle">{% endif %}{% if link.svg %}{% include icons/{{ link.svg }} %}{% else %}<i class="{{ link.fa }}" aria-hidden="true"></i>{% endif %}{% if link.url %}</a>{% else %}</button>{% endif %}</li>{% endif %}{% endfor %}
           </ul>
           <p class="social-handle" id="social-handle" role="status"></p>
-          <p class="contact-line"><a href="mailto:{{ site.contact_info.email }}">{{ site.contact_info.email }}</a><br>{{ site.contact_info.location }}</p>
+          <p class="contact-line">{{ site.contact_info.location }}<br><a href="mailto:{{ site.contact_info.email }}">{{ site.contact_info.email }}</a></p>
         </div>
       </div>
       <div class="row">

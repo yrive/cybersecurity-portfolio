@@ -30,31 +30,45 @@ contact_info:
   links:
     - name: LinkedIn
       fa: fab fa-linkedin-in
+      color: "#0A66C2"
+      ink: "#fff"
       handle: yrive
       url: https://www.linkedin.com/in/yrive/
     - name: GitHub
       fa: fab fa-github
+      color: "#181717"
+      ink: "#fff"
       handle: yrive
       url: https://github.com/yrive
     # A site stays hidden until its handle is filled in. Without a url, its icon is a button that shows the handle.
     - name: TryHackMe
       svg: tryhackme.svg
+      color: "#C11111"
+      ink: "#fff"
       handle: yrive
       url: https://tryhackme.com/p/yrive
     - name: Hack The Box
       svg: hackthebox.svg
+      color: "#9FEF00"
+      ink: "#111927"
       handle: yrive
       url:
     - name: Discord
       fa: fab fa-discord
+      color: "#5865F2"
+      ink: "#fff"
       handle: yrive_
       url:
     - name: Instagram
       fa: fab fa-instagram
+      color: "linear-gradient(45deg, #F56040, #E1306C 35%, #C13584 65%, #833AB4)"
+      ink: "#fff"
       handle: thebrunchloredesk
       url: https://www.instagram.com/thebrunchloredesk/
     - name: Website
       fa: fas fa-globe
+      color: "#2dd7b9"
+      ink: "#001846"
       handle: brunchlore.com
       url: https://brunchlore.com
 
