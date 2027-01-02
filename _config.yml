@@ -36,7 +36,7 @@ contact_info:
       url: https://github.com/yrive
     # A site stays hidden until its handle is filled in. Without a url, the handle shows as plain text.
     - name: TryHackMe
-      handle:
+      handle: yrive
       url:
     - name: Hack The Box
       handle: yrive
