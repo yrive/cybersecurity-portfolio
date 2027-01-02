@@ -59,18 +59,6 @@ contact_info:
       ink: "#fff"
       handle: yrive_
       url:
-    - name: Instagram
-      fa: fab fa-instagram
-      color: "linear-gradient(45deg, #F56040, #E1306C 35%, #C13584 65%, #833AB4)"
-      ink: "#fff"
-      handle: thebrunchloredesk
-      url: https://www.instagram.com/thebrunchloredesk/
-    - name: Website
-      fa: fas fa-globe
-      color: "#2dd7b9"
-      ink: "#001846"
-      handle: brunchlore.com
-      url: https://brunchlore.com
 
 # Color settings (hex-codes without the leading hash-tag)
 color:
