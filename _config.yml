@@ -37,7 +37,7 @@ contact_info:
     # A site stays hidden until its handle is filled in. Without a url, the handle shows as plain text.
     - name: TryHackMe
       handle: yrive
-      url:
+      url: https://tryhackme.com/p/yrive
     - name: Hack The Box
       handle: yrive
       url:
