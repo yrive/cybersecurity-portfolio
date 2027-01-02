@@ -3,6 +3,22 @@
   <div class="footer-above">
     <div class="container">
       <div class="row">
+        <div class="footer-col col-md-4">
+          <h3>Location</h3>
+          <p>{{ site.contact_info.location }}</p>
+        </div>
+        <div class="footer-col col-md-4">
+          <h3>{{ site.footer.social }}</h3>
+          <p>{% for link in site.contact_info.links %}{% if link.handle and link.url %}
+            {{ link.name }}: <a href="{{ link.url }}">{{ link.handle }}</a><br>{% endif %}{% endfor %}
+          </p>
+        </div>
+        <div class="footer-col col-md-4">
+          <h3>Email</h3>
+          <p><a href="mailto:{{ site.contact_info.email }}">{{ site.contact_info.email }}</a></p>
+        </div>
+      </div>
+      <div class="row">
         <div class="footer-col col-md-12">
           <h3>{{ site.footer.credits }}</h3>
           <p>{{ site.credits }}</p>

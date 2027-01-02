@@ -383,6 +383,11 @@ footer .footer-col {
     }
 }
 
+footer .footer-col p a {
+    color: #fff;
+    text-decoration: underline;
+}
+
 footer .footer-below {
     padding: 25px 0;
     background-color: #{{ site.color.secondary-dark }};
